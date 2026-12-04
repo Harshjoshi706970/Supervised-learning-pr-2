@@ -214,7 +214,5 @@ checked before relying on the comparison:
 -   Consider saving the final fitted model and documenting its intended
     use.
 
-## Author
 
-Add your name, GitHub profile, or contact information here.
 
